@@ -15,11 +15,7 @@ Demo login (auto-seeded): **demo@medassist.app / Demo1234!**
 ## Turn on the real AI (optional)
 Without a key the app runs in **offline mode** (a rule-based engine over a built-in clinical knowledge base).
 With a key, the chatbot and image analysis use Claude:
-```bash
-export ANTHROPIC_API_KEY=sk-ant-...        # required for LLM chat + image analysis
-export ANTHROPIC_MODEL=claude-sonnet-5-5   # optional
-npm start
-```
+
 **Safety design:** emergencies (chest pain + breathlessness, stroke signs, self-harm, etc.) are *always* answered by
 deterministic rules, never left to the model, and the rule-engine triage level is passed to the LLM as a floor.
 
