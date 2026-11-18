@@ -1,0 +1,9 @@
+services:
+  medassist:
+    build: .
+    ports: ["3000:3000"]
+    env_file: .env
+    volumes: ["medassist-data:/data"]
+    restart: unless-stopped
+volumes:
+  medassist-data:

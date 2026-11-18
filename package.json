@@ -1,0 +1,13 @@
+{
+  "name": "ai-medical-assistant",
+  "version": "1.0.0",
+  "description": "Full-stack AI medical assistant: symptom checker, triage, chatbot, meds, appointments, EHR, imaging, monitoring, wellness, wearables",
+  "main": "server/index.js",
+  "engines": { "node": ">=22.5" },
+  "scripts": {
+    "start": "node --no-warnings server/index.js",
+    "dev": "node --no-warnings --watch server/index.js",
+    "test": "node --no-warnings test/run.js"
+  },
+  "license": "MIT"
+}

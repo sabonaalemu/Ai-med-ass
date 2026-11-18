@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MedAssist – AI Medical Assistant</title>
+  <meta name="description" content="AI symptom checker, medical chatbot, medication reminders, appointments, health records and wearable monitoring.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M26 14h12v12h12v12H38v12H26V38H14V26h12z' fill='white'/%3E%3C/svg%3E">
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" href="/icon.svg">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div id="auth" class="auth" hidden></div>
+  <div id="shell" class="shell" hidden>
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><span class="logo" aria-hidden="true">+</span><span>MedAssist</span></div>
+      <nav id="nav" aria-label="Main"></nav>
+      <div class="side-foot">
+        <div id="aiBadge" class="chip"></div>
+        <button id="logoutBtn" class="btn ghost small">Sign out</button>
+      </div>
+    </aside>
+    <div class="main">
+      <header class="topbar">
+        <button id="menuBtn" class="btn ghost icon" aria-label="Menu" aria-controls="sidebar">☰</button>
+        <h1 id="pageTitle">Dashboard</h1>
+        <button id="emergencyBtn" class="btn danger small" title="Emergency information">🚨 Emergency</button>
+      </header>
+      <main id="view" tabindex="-1"></main>
+      <footer class="disclaimer">MedAssist provides general health information and is not a substitute for professional medical advice, diagnosis or treatment. In an emergency call your local emergency number.</footer>
+    </div>
+  </div>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <dialog id="dlg"></dialog>
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>
