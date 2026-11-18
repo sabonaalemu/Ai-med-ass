@@ -6,7 +6,7 @@ wearables and get diet/wellness plans.
 
 **Zero npm dependencies.** Runs on Node.js ≥ 22.5 using its built-in HTTP server, `node:sqlite`, and `crypto`.
 
-```bash
+``bash
 npm start            # http://localhost:3000
 npm test             # 173 end-to-end tests (boots the real server on a temp DB)
 ```
